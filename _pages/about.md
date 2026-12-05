@@ -50,6 +50,9 @@ I organize the [Stanford Security Lunch](https://securitylunch.stanford.edu/). P
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Symposia for Undergraduate Research and Public Service (Stanford, CA): October 2022
 
 ## Teaching <a id="teaching"></a>
+**Stanford University (Graduate)**
+<br>&nbsp;&nbsp;&nbsp;&nbsp;CS 255: Introduction to Cryptography - Teaching Assistant (Winter 2027)
+
 **Stanford University (Undergraduate)**
 <br>&nbsp;&nbsp;&nbsp;&nbsp;Math 19: Calculus - Teaching Assistant (Fall 2024)
 <br>&nbsp;&nbsp;&nbsp;&nbsp;INTLPOL268: Hack Lab (Introduction to Cybersecurity) - Course Assistant (Fall 2023)
